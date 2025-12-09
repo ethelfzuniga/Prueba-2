@@ -1,0 +1,75 @@
+:root {
+  --color-general: #686868;
+  --color-titulos: #303030;
+  --color-hover-menu: #fe8f01;
+  --fondo-header: #202020;
+  --fondo-footer: #353330;
+  --letra-footer: #777;
+}
+body {
+  font-size: 17px;
+  color: #666;
+}
+header {
+  background-color: var(--fondo-header);
+}
+.hero {
+  background-image: url("../img/hero-image.jpg");
+  background-size: cover;
+  height: 400px;
+}
+
+.hero h1 {
+  color: white;
+
+  font-size: 48px;
+}
+
+body section img {
+  width: 450px;
+  padding: 60px;
+}
+
+section h1 {
+  color: var(--color-titulos);
+}
+
+.text {
+  width: 350px;
+  padding: 1.5rem;
+  margin: 1rem;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  margin: 5px;
+}
+
+.card {
+  width: 300px;
+  text-align: center;
+  font-size: 14px;
+  margin-right: 40px;
+}
+
+.card h1 {
+  font-size: 22px;
+}
+
+.card img {
+  width: 100%;
+}
+
+footer {
+  background-color: var(--fondo-footer);
+  padding: 15px 0;
+  color: var(--letra-footer);
+  text-align: center;
+}
+footer img {
+  margin-bottom: 25px;
+  margin-top: 10px;
+}
